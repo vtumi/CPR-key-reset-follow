@@ -4,7 +4,7 @@
 
 ## 安装
 
-支持 **官方 Codex Proxy RS ≥3.41.2 · Linux x86_64 / ARM64**，宿主须支持 RPC v7、Management v2 和 Maintenance v1。
+支持 **官方 Codex Proxy RS ≥3.70.0 · Linux x86_64 / ARM64**，宿主须支持 RPC v9、Management v2 和 Maintenance v1。
 
 1. 打开宿主的 **插件管理 → 安装插件 → GitHub**。
 2. 填写 `vtumi/CPR-key-reset-follow`，标签留空，选择对应架构的正式版安装包。

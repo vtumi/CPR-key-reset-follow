@@ -2,8 +2,8 @@
 
 ## 开发依据
 
-SDK 与打包工具固定官方 [v3.41.2](https://github.com/zyycn/codex-proxy-rs/releases/tag/v3.41.2) 提交 `ba3baddbda7293d1d76ea066dd5e42298618c15a`，SDK crate 版本为 0.1.0，UI 使用官方 v0.3.0 发行包
-宿主最低版本为 3.41.2，不设置版本上限；所需合同为 RPC v7 / Management v2 / Maintenance v1，升级 SDK 时须同时核对最低宿主与打包工具，不能仅凭宿主版本号推断合同兼容
+SDK 与打包工具固定官方 [v3.70.0](https://github.com/zyycn/codex-proxy-rs/releases/tag/v3.70.0) 提交 `e110812fe1b6726459ce709ec11e7cb4f59c9643`，SDK crate 版本为 0.1.0，UI 使用官方 v0.3.0 发行包
+宿主最低版本为 3.70.0，不设置版本上限；所需合同为 RPC v9 / Management v2 / Maintenance v1，升级 SDK 时须同时核对最低宿主与打包工具，不能仅凭宿主版本号推断合同兼容
 开发与打包后的管理页入口均须声明 `<meta name="codex-proxy-ui-theme-prefix" content="cp">`，与官方 UI 和页面 CSS 的 `--cp-*` 前缀一致。
 先阅读 [设计合同](docs/design.md)，周期判定与重置语义属于数据安全边界
 

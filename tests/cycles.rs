@@ -57,10 +57,10 @@ fn manifest_matches_target_contract() {
     let raw: serde_json::Value = serde_json::from_slice(manifest_bytes).unwrap();
     assert_eq!(manifest.plugin_id().unwrap(), "tumi.key-reset-follow");
     assert_eq!(manifest.version.to_string(), env!("CARGO_PKG_VERSION"));
-    assert_eq!(gateway_plugin_sdk::PROTOCOL_VERSION, 7);
+    assert_eq!(gateway_plugin_sdk::PROTOCOL_VERSION, 9);
     assert_eq!(raw["contributes"]["management"]["version"], 2);
     assert_eq!(raw["contributes"]["maintenance"]["version"], 1);
-    for (host, allowed) in [("3.41.1", false), ("3.41.2", true), ("4.0.0", true)] {
+    for (host, allowed) in [("3.69.0", false), ("3.70.0", true), ("4.0.0", true)] {
         assert_eq!(
             manifest
                 .engines
